@@ -1,0 +1,14 @@
+# 美国 (US) 需要对应地区节点访问的直播源规则
+# 仅收录普通国际节点探测受限（HTTP 403/451/401 或明确标注 Geo-blocked）的域名/IP；
+# 任意国际节点可直接访问的源不写入此规则。
+payload:
+  - IP-CIDR,103.253.74.210/32,no-resolve # CNN International [http_403]
+  - IP-CIDR,212.5.144.156/32,no-resolve # CNN [http_403, geo-blocked]
+  - DOMAIN,86fdc85a.wurl.com # Bloomberg Originals [http_403]
+  - DOMAIN,amg00312-amg00312c54-amgplt0022.playout.now3.amagi.tv # ABC WBAY-TV [http_403, geo-blocked]
+  - DOMAIN,amg00327-coxmediagroup-wftvbreakingnews-vizious-bfgi2.amagi.tv # ABC WFTV [http_403, geo-blocked]
+  - DOMAIN,amg00327-coxmediagroup-wsbbreaking-vizious-lg4u0.amagi.tv # ABC WSB-TV [http_403, geo-blocked]
+  - DOMAIN,cache0.wonvt.st # ABC [http_403]
+  - DOMAIN,cdn-ue1-prod.tsv2.amagi.tv # ABC WSOC-TV [http_401]
+  - DOMAIN,d2a6g6zgxepbwi.cloudfront.net # ABC WBRZ-TV [http_403]
+  - DOMAIN,d3svnrf3rmq619.cloudfront.net # ABC KRGV-TV [http_403]

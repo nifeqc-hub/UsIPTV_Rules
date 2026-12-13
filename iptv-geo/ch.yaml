@@ -1,0 +1,11 @@
+# 瑞士 (CH) 需要对应地区节点访问的直播源规则
+# 仅收录普通国际节点探测受限（HTTP 403/451/401 或明确标注 Geo-blocked）的域名/IP；
+# 任意国际节点可直接访问的源不写入此规则。
+payload:
+  - DOMAIN,cache1a.netplus.ch # TVM 3 [http_403]
+  - DOMAIN,edge14.vedge.infomaniak.com # Rhone TV [http_403, geo-blocked]
+  - DOMAIN,hostemea1236.s.gy # Nick Schweiz [http_403]
+  - DOMAIN,livehd.vedge.infomaniak.com # Canal 9 [http_403]
+  - DOMAIN,rtsinfo-d.akamaized.net # RTS Info [http_403]
+  - DOMAIN,videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv # wedotv Movies [http_403, geo-blocked]
+  - DOMAIN,visualradio-rts-couleur3-d.akamaized.net # Couleur 3 [http_403]

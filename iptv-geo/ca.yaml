@@ -1,0 +1,12 @@
+# 加拿大 (CA) 需要对应地区节点访问的直播源规则
+# 仅收录普通国际节点探测受限（HTTP 403/451/401 或明确标注 Geo-blocked）的域名/IP；
+# 任意国际节点可直接访问的源不写入此规则。
+payload:
+  - DOMAIN,932y483pdjv8-hls-live.5centscdn.com # TV Punjab [http_401, geo-blocked]
+  - DOMAIN,amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv # NatureTime [http_403]
+  - DOMAIN,cbcrclinear-tor.akamaized.net # CBC Television [http_403, geo-blocked]
+  - DOMAIN,d3uyzhwvmemdyf.cloudfront.net # Hard Knocks [http_403]
+  - DOMAIN,mhz-samsung-linear-ca.samsung.wurl.tv # MHZ [http_403]
+  - DOMAIN,temp4.isilive.ca # CHCO-TV [URLError, geo-blocked]
+  - DOMAIN,tvalive-dai01.akamaized.net # TVA [http_403, geo-blocked]
+  - DOMAIN,tvalive.akamaized.net # LCN [http_403, geo-blocked]

@@ -1,0 +1,8 @@
+# 菲律宾 (PH) 需要对应地区节点访问的直播源规则
+# 仅收录普通国际节点探测受限（HTTP 403/451/401 或明确标注 Geo-blocked）的域名/IP；
+# 任意国际节点可直接访问的源不写入此规则。
+payload:
+  - DOMAIN,amg19223-amg19223c2-amgplt0351.playout.now3.amagi.tv # TAP Sports [http_403, geo-blocked]
+  - DOMAIN,amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv # Premier Sports [http_403]
+  - DOMAIN,amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv # Premier Sports 2 [http_403]
+  - DOMAIN,cdn.vegasplus.us # Mindanow Network, Living Asia Channel [http_403]

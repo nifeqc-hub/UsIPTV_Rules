@@ -1,0 +1,7 @@
+# 奥地利 (AT) 需要对应地区节点访问的直播源规则
+# 仅收录普通国际节点探测受限（HTTP 403/451/401 或明确标注 Geo-blocked）的域名/IP；
+# 任意国际节点可直接访问的源不写入此规则。
+payload:
+  - DOMAIN,1853185335.rsc.cdn77.org # K19 [http_403]
+  - DOMAIN,3ea22335.wurl.com # Red Bull TV [http_403]
+  - IP-CIDR,89.187.168.245/32,no-resolve # Uppera Balkan [RemoteDisconnected, geo-blocked]

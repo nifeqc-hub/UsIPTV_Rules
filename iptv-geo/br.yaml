@@ -1,0 +1,9 @@
+# 巴西 (BR) 需要对应地区节点访问的直播源规则
+# 仅收录普通国际节点探测受限（HTTP 403/451/401 或明确标注 Geo-blocked）的域名/IP；
+# 任意国际节点可直接访问的源不写入此规则。
+payload:
+  - IP-CIDR,170.84.165.204/32,no-resolve # Band, Record [http_403]
+  - DOMAIN,cdn-5.nxplay.com.br # BandNews, Band Sports [http_403]
+  - DOMAIN,stmv.webtvninjas.com.br # RCTV Brasil [http_403]
+  - DOMAIN,stmv1.transmissaodigital.com # Blitstv [http_403]
+  - DOMAIN,video01.logicahost.com.br # MKK Web TV [http_403]

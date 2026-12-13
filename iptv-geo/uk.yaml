@@ -1,0 +1,15 @@
+# 英国 (UK) 需要对应地区节点访问的直播源规则
+# 仅收录普通国际节点探测受限（HTTP 403/451/401 或明确标注 Geo-blocked）的域名/IP；
+# 任意国际节点可直接访问的源不写入此规则。
+payload:
+  - IP-CIDR,193.46.58.239/32,no-resolve # Channel 5 [http_403]
+  - DOMAIN,37b4c228.wurl.com # FIFA+ [http_403]
+  - DOMAIN,4397879b.wurl.com # FIFA+ [http_403]
+  - DOMAIN,5d95f7d7.wurl.com # FIFA+ [http_403]
+  - DOMAIN,amg01076-lightningintern-gbnewsau-samsungau-et7fz.amagi.tv # GB News [http_403]
+  - DOMAIN,amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv # GREAT! movies [http_403]
+  - DOMAIN,cffda8ff.wurl.com # FIFA+ Women [http_403]
+  - DOMAIN,linear021-gb-hls1-prd-ak.cdn.skycdp.com # Sky News [http_403]
+  - DOMAIN,live-blaze-ssai.simplestreamcdn.com # Blaze [http_403, geo-blocked]
+  - DOMAIN,live.blaze.tv # Blaze [http_403]
+  - DOMAIN,vs-cmaf-pushb-uk-live.akamaized.net # BBC One, BBC Three, BBC Two [http_403, geo-blocked]

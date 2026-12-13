@@ -1,0 +1,7 @@
+# 葡萄牙 (PT) 需要对应地区节点访问的直播源规则
+# 仅收录普通国际节点探测受限（HTTP 403/451/401 或明确标注 Geo-blocked）的域名/IP；
+# 任意国际节点可直接访问的源不写入此规则。
+payload:
+  - DOMAIN,amg01074-fueltv-amg01074c1-firetv-us-3150.playouts.now.amagi.tv # FUEL TV [http_403, geo-blocked]
+  - DOMAIN,sic.live.impresa.pt # SIC [http_403, geo-blocked]
+  - DOMAIN,sicnot.live.impresa.pt # SIC Noticias [http_403, geo-blocked]

@@ -1,0 +1,9 @@
+# 中国香港 (HK) 需要对应地区节点访问的直播源规则
+# 仅收录普通国际节点探测受限（HTTP 403/451/401 或明确标注 Geo-blocked）的域名/IP；
+# 任意国际节点可直接访问的源不写入此规则。
+payload:
+  - DOMAIN,cdn10jtedge.indihometv.com # Thrill [http_403]
+  - DOMAIN,rthktv32-live.akamaized.net # RTHK TV 32 [http_403, geo-blocked]
+  - DOMAIN,rthktv33-live.akamaized.net # RTHK TV 33 [http_403, geo-blocked]
+  - DOMAIN,rthktv34-live.akamaized.net # RTHK TV 34 [http_403, geo-blocked]
+  - DOMAIN,rthktv35-live.akamaized.net # RTHK TV 35 [http_403, geo-blocked]

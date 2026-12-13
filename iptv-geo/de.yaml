@@ -1,0 +1,12 @@
+# 德国 (DE) 需要对应地区节点访问的直播源规则
+# 仅收录普通国际节点探测受限（HTTP 403/451/401 或明确标注 Geo-blocked）的域名/IP；
+# 任意国际节点可直接访问的源不写入此规则。
+payload:
+  - DOMAIN,eafbca58.wurl.com # Curiosity NOW [http_403]
+  - DOMAIN,ma.anixa.tv # Anixe HD Serie, Anixe + [http_403]
+  - DOMAIN,w-live2weltcms.akamaized.net # WELT [http_403]
+  - DOMAIN,zdf-hls-15.akamaized.net # ZDF [http_403]
+  - DOMAIN,zdf-hls-16.akamaized.net # ZDFneo [http_403]
+  - DOMAIN,zdf-hls-17.akamaized.net # ZDFinfo [http_403]
+  - DOMAIN,zdf-hls-18.akamaized.net # 3sat [http_403]
+  - DOMAIN,zdf-hls-19.akamaized.net # phoenix [http_403, geo-blocked]

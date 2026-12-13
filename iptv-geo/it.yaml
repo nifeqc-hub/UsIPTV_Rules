@@ -1,0 +1,10 @@
+# 意大利 (IT) 需要对应地区节点访问的直播源规则
+# 仅收录普通国际节点探测受限（HTTP 403/451/401 或明确标注 Geo-blocked）的域名/IP；
+# 任意国际节点可直接访问的源不写入此规则。
+payload:
+  - DOMAIN,59d8c0cee6f3d.streamlock.net # Antenna Tre [URLError, geo-blocked]
+  - DOMAIN,cgentertainment-cgtv-1-it.samsung.wurl.tv # CG Entertainment [http_403]
+  - DOMAIN,hlslive-web-gcdn-skycdn-it.akamaized.net # TV8, Cielo [http_403]
+  - DOMAIN,live02-seg.msf.cdn.mediaset.net # Canale 5, Italia 1, Rete 4 [http_403]
+  - DOMAIN,live3-mediaset-it.akamaized.net # Canale 5, Italia 1, 20 [URLError, geo-blocked]
+  - DOMAIN,rainews1-live.akamaized.net # Rai News 24 [http_403]

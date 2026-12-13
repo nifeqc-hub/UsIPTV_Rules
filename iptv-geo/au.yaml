@@ -1,0 +1,7 @@
+# 澳大利亚 (AU) 需要对应地区节点访问的直播源规则
+# 仅收录普通国际节点探测受限（HTTP 403/451/401 或明确标注 Geo-blocked）的域名/IP；
+# 任意国际节点可直接访问的源不写入此规则。
+payload:
+  - DOMAIN,9now-livestreams-fhd-t.akamaized.net # Channel 9 [not_manifest, geo-blocked]
+  - DOMAIN,9now-livestreams.akamaized.net # 9Gem, 9Go!, 9Life [http_400, geo-blocked]
+  - DOMAIN,skylivetab-new.akamaized.net # Sky Racing 2 [http_403, geo-blocked]

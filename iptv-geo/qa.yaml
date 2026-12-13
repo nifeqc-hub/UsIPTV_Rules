@@ -1,0 +1,8 @@
+# 卡塔尔 (QA) 需要对应地区节点访问的直播源规则
+# 仅收录普通国际节点探测受限（HTTP 403/451/401 或明确标注 Geo-blocked）的域名/IP；
+# 任意国际节点可直接访问的源不写入此规则。
+payload:
+  - DOMAIN,googlecdn1.alkassdigital.net # QBC [http_403]
+  - DOMAIN,live-hls-apps-ajd-fa.getaj.net # Al Jazeera Documentary [http_403, geo-blocked]
+  - DOMAIN,live-hls-web-ajd.getaj.net # Al Jazeera Documentary [http_403]
+  - DOMAIN,liveeu-gcp.alkassdigital.net # Alkass Four, Alkass One, Alkass Three [http_403]

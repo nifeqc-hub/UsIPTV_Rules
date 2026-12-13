@@ -1,0 +1,10 @@
+# 西班牙 (ES) 需要对应地区节点访问的直播源规则
+# 仅收录普通国际节点探测受限（HTTP 403/451/401 或明确标注 Geo-blocked）的域名/IP；
+# 任意国际节点可直接访问的源不写入此规则。
+payload:
+  - DOMAIN,9laloma.tv # 9 la Loma TV [http_403, geo-blocked]
+  - DOMAIN,directes-tv-cat.3catdirectes.cat # 3Cat Exclusiu 1, 3Cat Exclusiu 2, 3Cat Exclusiu 3 [http_403, geo-blocked]
+  - DOMAIN,directes-tv-es.3catdirectes.cat # 3CatInfo [http_403]
+  - DOMAIN,directes3-tv-cat.3catdirectes.cat # TV3 [http_403, geo-blocked]
+  - DOMAIN,liveingesta318.cdnmedia.tv # 101tv Antequera, 101tv Cadiz, 101tv Malaga [http_403, geo-blocked]
+  - DOMAIN,liveingesta360.cdnmedia.tv # 101tv Sevilla [http_403]

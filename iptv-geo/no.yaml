@@ -1,0 +1,5 @@
+# 挪威 (NO) 需要对应地区节点访问的直播源规则
+# 仅收录普通国际节点探测受限（HTTP 403/451/401 或明确标注 Geo-blocked）的域名/IP；
+# 任意国际节点可直接访问的源不写入此规则。
+payload:
+  - DOMAIN,nrk-live-no.akamaized.net # NRK1, NRK2, NRK3 [http_403, geo-blocked]

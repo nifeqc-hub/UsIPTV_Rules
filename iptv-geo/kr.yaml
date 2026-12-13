@@ -1,0 +1,7 @@
+# 韩国 (KR) 需要对应地区节点访问的直播源规则
+# 仅收录普通国际节点探测受限（HTTP 403/451/401 或明确标注 Geo-blocked）的域名/IP；
+# 任意国际节点可直接访问的源不写入此规则。
+payload:
+  - DOMAIN,channelalive.ktcdn.co.kr # Channel A [http_403, geo-blocked]
+  - DOMAIN,mytv.dothome.co.kr # MBC Drama [not_manifest, geo-blocked]
+  - DOMAIN,stream1.knn.co.kr # HLDG-DTV [http_403]
