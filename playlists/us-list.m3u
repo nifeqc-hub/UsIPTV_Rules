@@ -1,0 +1,37 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/nifeqc-hub/UsIPTV_Rules/main/playlists/us-guide.xml.gz"
+#EXTINF:-1 tvg-id="US.Local.KAAL" group-title="美国地方台 · ABC",ABC KAAL · 奥斯汀 (MN)
+https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.KGTV" group-title="美国地方台 · ABC",ABC KGTV · 圣迭戈 (CA)
+https://amg01438-amg01438c6-vizio-us-10897.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.KSTP" group-title="美国地方台 · ABC",ABC KSTP · 圣保罗 (MN)
+https://amg01942-amg01942c2-stirr-us-10173.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.KTRK" group-title="美国地方台 · ABC",ABC KTRK · 休斯敦 (TX)
+https://amg01438-amg01438c18-vizio-us-10901.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.WCPO" group-title="美国地方台 · ABC",ABC WCPO · 辛辛那提 (OH)
+https://amg01438-amg01438c29-vizio-us-10903.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.WEWS" group-title="美国地方台 · ABC",ABC WEWS · 克利夫兰 (OH)
+https://amg01438-amg01438c1-vizio-us-10865.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.WWAY" group-title="美国地方台 · ABC",ABC WWAY · 威尔明顿 (NC)
+https://townnews.g-mana.live/media/027a05c7-43b6-49eb-ad10-a0c0f10a0754/main.m3u8
+#EXTINF:-1 tvg-id="US.Local.KMTV" group-title="美国地方台 · CBS",CBS KMTV · 奥马哈 (NE)
+https://amg01438-amg01438c9-vizio-us-10858.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.WDEF" group-title="美国地方台 · CBS",CBS WDEF · 查塔努加 (TN)
+https://townnews.g-mana.live/media/a54a6409-5e91-46f0-9fee-06904c1fd094/main.m3u8
+#EXTINF:-1 tvg-id="US.Local.WTKR" group-title="美国地方台 · CBS",CBS WTKR · 诺福克 (VA)
+https://amg01438-amg01438c24-vizio-us-10860.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.WTVR" group-title="美国地方台 · CBS",CBS WTVR · 里士满 (VA)
+https://amg01438-amg01438c39-vizio-us-10910.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.KSTU" group-title="美国地方台 · FOX",FOX KSTU · 盐湖城 (UT)
+https://amg01438-amg01438c10-vizio-us-10896.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.KJRH" group-title="美国地方台 · NBC",NBC KJRH · 塔尔萨 (OK)
+https://amg01438-amg01438c8-vizio-us-10941.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.KSHB" group-title="美国地方台 · NBC",NBC KSHB · 堪萨斯城 (MO)
+https://amg01438-amg01438c35-vizio-us-10899.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.WHEC" group-title="美国地方台 · NBC",NBC WHEC · 罗切斯特 (NY)
+https://amg01942-amg01942c4-stirr-us-10190.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.WNYT" group-title="美国地方台 · NBC",NBC WNYT · 奥尔巴尼 (NY)
+https://amg01942-amg01942c5-stirr-us-10184.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.WPTV" group-title="美国地方台 · NBC",NBC WPTV · 西棕榈滩 (FL)
+https://amg01438-amg01438c2-vizio-us-10862.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.WTMJ" group-title="美国地方台 · NBC",NBC WTMJ · 密尔沃基 (WI)
+https://amg01438-amg01438c40-vizio-us-10892.playouts.now.amagi.tv/playlist.m3u8

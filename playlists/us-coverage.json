@@ -1,0 +1,26 @@
+{
+  "channels": 18,
+  "programmes": 1573,
+  "per_channel": {
+    "US.Local.KAAL": 80,
+    "US.Local.KGTV": 86,
+    "US.Local.KSTP": 88,
+    "US.Local.KTRK": 90,
+    "US.Local.WCPO": 89,
+    "US.Local.WEWS": 83,
+    "US.Local.WWAY": 93,
+    "US.Local.KMTV": 91,
+    "US.Local.WDEF": 96,
+    "US.Local.WTKR": 91,
+    "US.Local.WTVR": 91,
+    "US.Local.KSTU": 95,
+    "US.Local.KJRH": 87,
+    "US.Local.KSHB": 81,
+    "US.Local.WHEC": 82,
+    "US.Local.WNYT": 90,
+    "US.Local.WPTV": 81,
+    "US.Local.WTMJ": 79
+  },
+  "earliest_channel_end_utc": "2026-12-24T06:00:00+00:00",
+  "note": "地面主频道参考排期，网络版地方新闻和重播可能不同。"
+}

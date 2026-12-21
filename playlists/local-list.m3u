@@ -1,0 +1,81 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/nifeqc-hub/UsIPTV_Rules/main/playlists/local-guide.xml.gz"
+#EXTINF:-1 tvg-id="CentralTaiwan.tw" tvg-name="台湾生活新闻" group-title="中国台湾地方台",台湾生活新闻
+https://d2c3knvd5vy5p4.cloudfront.net/hls/index.m3u8
+#EXTINF:-1 tvg-id="RTHKVideoNews.hk" tvg-name="香港电台视像新闻 [中国香港节点]" group-title="中国香港地方台",香港电台视像新闻 [中国香港节点]
+https://rthkcnews-live.akamaized.net/hls/live/2043518/633065/CNewsLive/master.m3u8
+#EXTINF:-1 tvg-id="HLCGDTV.kr" tvg-name="G1 江原" group-title="韩国地方台",G1 江原
+https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLKJDTV.kr" tvg-name="JIBS 济州" group-title="韩国地方台",JIBS 济州
+http://123.140.197.22/stream/1/play.m3u8
+#EXTINF:-1 tvg-id="HLDQDTV.kr" tvg-name="JTV 全州" group-title="韩国地方台",JTV 全州
+http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCQDTV.kr" tvg-name="MBC 大田" group-title="韩国地方台",MBC 大田
+https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCTDTV.kr" tvg-name="MBC 大邱" group-title="韩国地方台",MBC 大邱
+https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLANDTV.kr" tvg-name="MBC 春川" group-title="韩国地方台",MBC 春川
+https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLAMDTV.kr" tvg-name="MBC 木浦" group-title="韩国地方台",MBC 木浦
+http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDPDTV.kr" tvg-name="UBC 蔚山" group-title="韩国地方台",UBC 蔚山
+https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
+#EXTINF:-1 tvg-id="US.Local.KAAL" group-title="美国地方台 · ABC",ABC KAAL · 奥斯汀 (MN)
+https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.KGTV" group-title="美国地方台 · ABC",ABC KGTV · 圣迭戈 (CA)
+https://amg01438-amg01438c6-vizio-us-10897.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.KSTP" group-title="美国地方台 · ABC",ABC KSTP · 圣保罗 (MN)
+https://amg01942-amg01942c2-stirr-us-10173.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.KTRK" group-title="美国地方台 · ABC",ABC KTRK · 休斯敦 (TX)
+https://amg01438-amg01438c18-vizio-us-10901.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.WCPO" group-title="美国地方台 · ABC",ABC WCPO · 辛辛那提 (OH)
+https://amg01438-amg01438c29-vizio-us-10903.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.WEWS" group-title="美国地方台 · ABC",ABC WEWS · 克利夫兰 (OH)
+https://amg01438-amg01438c1-vizio-us-10865.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.WWAY" group-title="美国地方台 · ABC",ABC WWAY · 威尔明顿 (NC)
+https://townnews.g-mana.live/media/027a05c7-43b6-49eb-ad10-a0c0f10a0754/main.m3u8
+#EXTINF:-1 tvg-id="US.Local.KMTV" group-title="美国地方台 · CBS",CBS KMTV · 奥马哈 (NE)
+https://amg01438-amg01438c9-vizio-us-10858.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.WDEF" group-title="美国地方台 · CBS",CBS WDEF · 查塔努加 (TN)
+https://townnews.g-mana.live/media/a54a6409-5e91-46f0-9fee-06904c1fd094/main.m3u8
+#EXTINF:-1 tvg-id="US.Local.WTKR" group-title="美国地方台 · CBS",CBS WTKR · 诺福克 (VA)
+https://amg01438-amg01438c24-vizio-us-10860.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.WTVR" group-title="美国地方台 · CBS",CBS WTVR · 里士满 (VA)
+https://amg01438-amg01438c39-vizio-us-10910.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.KSTU" group-title="美国地方台 · FOX",FOX KSTU · 盐湖城 (UT)
+https://amg01438-amg01438c10-vizio-us-10896.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.KJRH" group-title="美国地方台 · NBC",NBC KJRH · 塔尔萨 (OK)
+https://amg01438-amg01438c8-vizio-us-10941.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.KSHB" group-title="美国地方台 · NBC",NBC KSHB · 堪萨斯城 (MO)
+https://amg01438-amg01438c35-vizio-us-10899.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.WHEC" group-title="美国地方台 · NBC",NBC WHEC · 罗切斯特 (NY)
+https://amg01942-amg01942c4-stirr-us-10190.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.WNYT" group-title="美国地方台 · NBC",NBC WNYT · 奥尔巴尼 (NY)
+https://amg01942-amg01942c5-stirr-us-10184.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.WPTV" group-title="美国地方台 · NBC",NBC WPTV · 西棕榈滩 (FL)
+https://amg01438-amg01438c2-vizio-us-10862.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="US.Local.WTMJ" group-title="美国地方台 · NBC",NBC WTMJ · 密尔沃基 (WI)
+https://amg01438-amg01438c40-vizio-us-10892.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CBSNewsLosAngeles.us" tvg-name="CBS News · 洛杉矶" group-title="美国地方台 · 新闻",CBS News · 洛杉矶
+https://losandd87138.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+#EXTINF:-1 tvg-id="CBSNewsNewYork.us" tvg-name="CBS News · 纽约" group-title="美国地方台 · 新闻",CBS News · 纽约
+https://newyo9h67ea3.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+#EXTINF:-1 tvg-id="KITVIslandNews.us" tvg-name="KITV 4 Island News · 檀香山" group-title="美国地方台 · 新闻",KITV 4 Island News · 檀香山
+https://fuel-streaming-prod01.fuelmedia.io/v1/sem/c4067ddc-0e67-4928-b7ec-624481f721a6.m3u8
+#EXTINF:-1 tvg-id="BBCScotland.uk" tvg-name="BBC 苏格兰 [英国节点]" group-title="英国地方台",BBC 苏格兰 [英国节点]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotland_hd/pc_hd_abr_v2.m3u8
+#EXTINF:-1 tvg-id="C31Melbourne.au" tvg-name="C31 墨尔本" group-title="澳大利亚地方台",C31 墨尔本
+https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8
+#EXTINF:-1 tvg-id="MDRFernsehen.de" tvg-name="MDR 中德电视台" group-title="德国地方台",MDR 中德电视台
+https://dash4.antik.sk/live/test_mdr_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="NDRFernsehen.de" tvg-name="NDR 汉堡" group-title="德国地方台",NDR 汉堡
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8
+#EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-name="WDR 西德电视台" group-title="德国地方台",WDR 西德电视台
+https://dash3.antik.sk/live/test_wdr_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo · 加泰罗尼亚" group-title="西班牙地方台",3CatInfo · 加泰罗尼亚
+https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+#EXTINF:-1 tvg-id="AragonTV.es" tvg-name="Aragón TV · 阿拉贡" group-title="西班牙地方台",Aragón TV · 阿拉贡
+https://eu-a1-p-e-0b0e07cfe400b5ag3.cdn.mdstrm.com/live-stream-mp/d1hajab2w2oajq/504a744747b04321bc8042af57c2f7db/699341967864450d4f062ba9/index.m3u8
+#EXTINF:-1 tvg-id="TVGEuropa.es" tvg-name="TVG Europa · 加利西亚" group-title="西班牙地方台",TVG Europa · 加利西亚
+http://crtvg-europa.flumotion.cloud/crtvg/europa_high/chunks_dvr.m3u8
+#EXTINF:-1 tvg-id="TVG2.es" tvg-name="TVG2 · 加利西亚" group-title="西班牙地方台",TVG2 · 加利西亚
+https://crtvg-tvg2.flumotion.cloud/playlist.m3u8

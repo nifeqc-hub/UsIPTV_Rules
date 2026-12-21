@@ -1,0 +1,19 @@
+{
+  "channels": 40,
+  "covered": 28,
+  "missing": [
+    "C31Melbourne.au",
+    "HLAMDTV.kr",
+    "HLANDTV.kr",
+    "HLCGDTV.kr",
+    "HLCQDTV.kr",
+    "HLCTDTV.kr",
+    "HLDPDTV.kr",
+    "HLDQDTV.kr",
+    "HLKJDTV.kr",
+    "KITVIslandNews.us",
+    "RTHKVideoNews.hk",
+    "TVG2.es"
+  ],
+  "programmes": 2459
+}

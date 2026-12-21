@@ -1,0 +1,115 @@
+{
+  "channels": 69,
+  "covered": 43,
+  "programmes": 10909,
+  "unmatched": [
+    {
+      "id": "ABNChina.us@SD",
+      "name": "ABN China"
+    },
+    {
+      "id": "AndoTV.cn@SD",
+      "name": "安多卫视"
+    },
+    {
+      "id": "BaichengTV.cn@SD",
+      "name": "白城电视台"
+    },
+    {
+      "id": "BreadTV.cn@SD",
+      "name": "Bread TV"
+    },
+    {
+      "id": "CCTVCultureofQuality.cn@SD",
+      "name": "央视文化精品"
+    },
+    {
+      "id": "CCTVPlus1.cn@SD",
+      "name": "CCTV+ 1"
+    },
+    {
+      "id": "CCTVPlus2.cn@SD",
+      "name": "CCTV+ 2"
+    },
+    {
+      "id": "ChifengComprehensiveNewsChanel.cn@SD",
+      "name": "赤峰新闻综合"
+    },
+    {
+      "id": "ChuxiongNewsChannel.cn@SD",
+      "name": "楚雄新闻"
+    },
+    {
+      "id": "DongguanComprehensiveNewsChannel.cn@SD",
+      "name": "东莞新闻综合"
+    },
+    {
+      "id": "GuangzhouTV.cn@SD",
+      "name": "广州电视台"
+    },
+    {
+      "id": "HarbinComprehensiveNewsChannel.cn@SD",
+      "name": "哈尔滨新闻综合"
+    },
+    {
+      "id": "HarbinMovieChannel.cn@SD",
+      "name": "哈尔滨影视"
+    },
+    {
+      "id": "HunanEconomyChannel.cn@SD",
+      "name": "湖南经视"
+    },
+    {
+      "id": "HunanEntertainmentChannel.cn@SD",
+      "name": "湖南娱乐"
+    },
+    {
+      "id": "JilinCityChannel.cn@SD",
+      "name": "吉林都市"
+    },
+    {
+      "id": "JilinLifestyleChannel.cn@SD",
+      "name": "吉林生活"
+    },
+    {
+      "id": "JilinMovieChannel.cn@SD",
+      "name": "吉林影视"
+    },
+    {
+      "id": "JilinRuralChannel.cn@SD",
+      "name": "吉林乡村"
+    },
+    {
+      "id": "JingmenComprehensiveNewsChannel.cn@SD",
+      "name": "荆门新闻综合"
+    },
+    {
+      "id": "SipingTV.cn@SD",
+      "name": "四平电视台"
+    },
+    {
+      "id": "TVBRICSChinese.cn@SD",
+      "name": "TV BRICS 中文"
+    },
+    {
+      "id": "TonghuaTV.cn@SD",
+      "name": "通化电视台"
+    },
+    {
+      "id": "YanbianCineseComprehensiveChannel.cn@SD",
+      "name": "延边汉语综合"
+    },
+    {
+      "id": "YichangSanxiaGeneralChannel.cn@SD",
+      "name": "宜昌三峡综合"
+    },
+    {
+      "id": "YichangSanxiaTravelLifeChannel.cn@SD",
+      "name": "宜昌三峡旅游生活"
+    }
+  ],
+  "start": "2026-12-21T00:00:00+08:00",
+  "stop": "2026-12-28T00:00:00+08:00",
+  "invalid_sources": 0,
+  "source_failures": []
+}
