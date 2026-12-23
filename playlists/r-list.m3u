@@ -1,97 +1,97 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/nifeqc-hub/UsIPTV_Rules/main/playlists/r-guide.xml.gz"
-#EXTINF:-1 tvg-id="rakuten.jp.47" tvg-name="CH 104 · 日视 NEWS" tvg-chno="104" group-title="新闻与天气",CH 104 · 日视 NEWS
+#EXTINF:-1 tvg-id="rakuten.jp.47" tvg-name="日テレNEWS" tvg-chno="104" group-title="新闻与天气",日テレNEWS
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.108" tvg-name="CH 105 · FNN Prime Online" tvg-chno="105" group-title="新闻与天气",CH 105 · FNN Prime Online
+#EXTINF:-1 tvg-id="rakuten.jp.108" tvg-name="FNNプライムオンライン" tvg-chno="105" group-title="新闻与天气",FNNプライムオンライン
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.115" tvg-name="CH 106 · MBS 新闻" tvg-chno="106" group-title="新闻与天气",CH 106 · MBS 新闻
+#EXTINF:-1 tvg-id="rakuten.jp.115" tvg-name="MBSニュース" tvg-chno="106" group-title="新闻与天气",MBSニュース
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.45" tvg-name="CH 107 · Weathernews LiVE" tvg-chno="107" group-title="新闻与天气",CH 107 · Weathernews LiVE
+#EXTINF:-1 tvg-id="rakuten.jp.45" tvg-name="ウェザーニュースLiVE" tvg-chno="107" group-title="新闻与天气",ウェザーニュースLiVE
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.56" tvg-name="CH 109 · 共同通信新闻" tvg-chno="109" group-title="新闻与天气",CH 109 · 共同通信新闻
+#EXTINF:-1 tvg-id="rakuten.jp.56" tvg-name="共同通信News" tvg-chno="109" group-title="新闻与天气",共同通信News
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news3hlscmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.101" tvg-name="CH 110 · 日视 NEWS 精选" tvg-chno="110" group-title="新闻与天气",CH 110 · 日视 NEWS 精选
+#EXTINF:-1 tvg-id="rakuten.jp.101" tvg-name="日テレNEWSセレクト グルメや生活情報、ニュース解説満載！" tvg-chno="110" group-title="新闻与天气",日テレNEWSセレクト グルメや生活情報、ニュース解説満載！
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-newsselect-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.54" tvg-name="CH 111 · Oricon 新闻" tvg-chno="111" group-title="新闻与天气",CH 111 · Oricon 新闻
+#EXTINF:-1 tvg-id="rakuten.jp.54" tvg-name="オリコンニュース" tvg-chno="111" group-title="新闻与天气",オリコンニュース
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news2cmafhls-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.103" tvg-name="CH 113 · NewsWorld" tvg-chno="113" group-title="新闻与天气",CH 113 · NewsWorld
+#EXTINF:-1 tvg-id="rakuten.jp.103" tvg-name="NewsWorld" tvg-chno="113" group-title="新闻与天气",NewsWorld
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-newsworld-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.70" tvg-name="CH 114 · Bloomberg TV+（英语）" tvg-chno="114" group-title="国际新闻",CH 114 · Bloomberg TV+（英语）
+#EXTINF:-1 tvg-id="rakuten.jp.70" tvg-name="[英語]ﾌﾞﾙｰﾑﾊﾞｰｸﾞTV＋" tvg-chno="114" group-title="国际新闻",[英語]ﾌﾞﾙｰﾑﾊﾞｰｸﾞTV＋
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01601-bloomberg-bloombergplus-hls-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.90" tvg-name="CH 115 · Euronews（英语）" tvg-chno="115" group-title="国际新闻",CH 115 · Euronews（英语）
+#EXTINF:-1 tvg-id="rakuten.jp.90" tvg-name="[英語]ユーロニュース" tvg-chno="115" group-title="国际新闻",[英語]ユーロニュース
 https://cdn-apne1.tsv2.amagi.tv/linear/amg00882-euronewssa-euronewsengjp-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.120" tvg-name="CH 116 · Reuters 60（英语）" tvg-chno="116" group-title="国际新闻",CH 116 · Reuters 60（英语）
+#EXTINF:-1 tvg-id="rakuten.jp.120" tvg-name="[英語]Reuters 60" tvg-chno="116" group-title="国际新闻",[英語]Reuters 60
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00453-reuters-reuters-hls-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.92" tvg-name="CH 108 · TOKYO MX" tvg-chno="108" group-title="地方与旅行",CH 108 · TOKYO MX
+#EXTINF:-1 tvg-id="rakuten.jp.92" tvg-name="TOKYO MX チャンネル" tvg-chno="108" group-title="地方与旅行",TOKYO MX チャンネル
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/972b41fe8a694e51a874f3693d55031f/index.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.140" tvg-name="CH 117 · 故乡频道" tvg-chno="117" group-title="地方与旅行",CH 117 · 故乡频道
+#EXTINF:-1 tvg-id="rakuten.jp.140" tvg-name="ふるさとチャンネル" tvg-chno="117" group-title="地方与旅行",ふるさとチャンネル
 https://furusato-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-19-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=furusatoeu&ads.rtv_content_id=19&ads.stream_type=hlslinear&channel_id=19&publishing_platform_id=16&tenant_identifier=rchannels
-#EXTINF:-1 tvg-id="rakuten.jp.135" tvg-name="CH 186 · 铁路与旅行" tvg-chno="186" group-title="地方与旅行",CH 186 · 铁路与旅行
+#EXTINF:-1 tvg-id="rakuten.jp.135" tvg-name="鉄道・旅" tvg-chno="186" group-title="地方与旅行",鉄道・旅
 https://train-travel-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-13-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=traineu&ads.rtv_content_id=13&ads.stream_type=hlslinear&channel_id=13&publishing_platform_id=16&tenant_identifier=rchannels
-#EXTINF:-1 tvg-id="rakuten.jp.141" tvg-name="CH 188 · 九州与冲绳街区资讯" tvg-chno="188" group-title="地方与旅行",CH 188 · 九州与冲绳街区资讯
+#EXTINF:-1 tvg-id="rakuten.jp.141" tvg-name="九州・沖縄 街ネタ" tvg-chno="188" group-title="地方与旅行",九州・沖縄 街ネタ
 https://kyushu-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-20-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=kyushueu&ads.rtv_content_id=20&ads.stream_type=hlslinear&channel_id=20&publishing_platform_id=16&tenant_identifier=rchannels
-#EXTINF:-1 tvg-id="rakuten.jp.142" tvg-name="CH 189 · 北海道与东北街区资讯" tvg-chno="189" group-title="地方与旅行",CH 189 · 北海道与东北街区资讯
+#EXTINF:-1 tvg-id="rakuten.jp.142" tvg-name="北海道・東北 街ネタ" tvg-chno="189" group-title="地方与旅行",北海道・東北 街ネタ
 https://hokkaido-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-21-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=hokkaidoeu&ads.rtv_content_id=21&ads.stream_type=hlslinear&channel_id=21&publishing_platform_id=16&tenant_identifier=rchannels
-#EXTINF:-1 tvg-id="rakuten.jp.89" tvg-name="CH 120 · TOP BARÇA" tvg-chno="120" group-title="体育",CH 120 · TOP BARÇA
+#EXTINF:-1 tvg-id="rakuten.jp.89" tvg-name="TOP BARÇA" tvg-chno="120" group-title="体育",TOP BARÇA
 https://cdn-apne1.tsv2.amagi.tv/linear/amg17560-fcbarcelona-fcbenglishcmag-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.75" tvg-name="CH 123 · 高尔夫" tvg-chno="123" group-title="体育",CH 123 · 高尔夫
+#EXTINF:-1 tvg-id="rakuten.jp.75" tvg-name="ゴルフ" tvg-chno="123" group-title="体育",ゴルフ
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-fitness-cmaf1-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.97" tvg-name="CH 124 · 日视职业摔角经典" tvg-chno="124" group-title="体育",CH 124 · 日视职业摔角经典
+#EXTINF:-1 tvg-id="rakuten.jp.97" tvg-name="日ﾃﾚﾌﾟﾛﾚｽ ｱｰｶｲ部" tvg-chno="124" group-title="体育",日ﾃﾚﾌﾟﾛﾚｽ ｱｰｶｲ部
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-pro-wrestling-hls-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.129" tvg-name="CH 126 · Sky A" tvg-chno="126" group-title="体育",CH 126 · Sky A
+#EXTINF:-1 tvg-id="rakuten.jp.129" tvg-name="スカイA サプリ" tvg-chno="126" group-title="体育",スカイA サプリ
 https://a-sky-a-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-8-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=skyaeu&ads.rtv_content_id=8&ads.stream_type=hlslinear&channel_id=8&publishing_platform_id=16&tenant_identifier=rchannels
-#EXTINF:-1 tvg-id="rakuten.jp.132" tvg-name="CH 130 · GAORA ZERO" tvg-chno="130" group-title="体育",CH 130 · GAORA ZERO
+#EXTINF:-1 tvg-id="rakuten.jp.132" tvg-name="GAORA ZERO" tvg-chno="130" group-title="体育",GAORA ZERO
 https://gaora-zero-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-11-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=gaoraeu&ads.rtv_content_id=11&ads.stream_type=hlslinear&channel_id=11&publishing_platform_id=16&tenant_identifier=rchannels
-#EXTINF:-1 tvg-id="rakuten.jp.64" tvg-name="CH 133 · FUEL TV" tvg-chno="133" group-title="体育",CH 133 · FUEL TV
+#EXTINF:-1 tvg-id="rakuten.jp.64" tvg-name="FUEL TV" tvg-chno="133" group-title="体育",FUEL TV
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvjpcmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.73" tvg-name="CH 142 · 手冢制作 TV" tvg-chno="142" group-title="动画与少儿",CH 142 · 手冢制作 TV
+#EXTINF:-1 tvg-id="rakuten.jp.73" tvg-name="手塚プロダクションTV" tvg-chno="142" group-title="动画与少儿",手塚プロダクションTV
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime5-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.128" tvg-name="CH 150 · 儿童频道" tvg-chno="150" group-title="动画与少儿",CH 150 · 儿童频道
+#EXTINF:-1 tvg-id="rakuten.jp.128" tvg-name="キッズ" tvg-chno="150" group-title="动画与少儿",キッズ
 https://kids-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-7-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=kidseu&ads.rtv_content_id=7&ads.stream_type=hlslinear&channel_id=7&publishing_platform_id=16&tenant_identifier=rchannels
-#EXTINF:-1 tvg-id="rakuten.jp.94" tvg-name="CH 156 · NEW KPOP" tvg-chno="156" group-title="影视与综艺",CH 156 · NEW KPOP
+#EXTINF:-1 tvg-id="rakuten.jp.94" tvg-name="NEW KPOP" tvg-chno="156" group-title="影视与综艺",NEW KPOP
 https://ads.its-newid.net/api/manifest.m3u8?tp=r_channel&channel_name=newkpop&channel_id=newid_165&apikey=dc76a93e-178d-5156-d492-c01a0429525f&auth=3ba56277-fd5f03a0-8b874b17-894d93c7
-#EXTINF:-1 tvg-id="rakuten.jp.138" tvg-name="CH 170 · ムビドラTV · 影视" tvg-chno="170" group-title="影视与综艺",CH 170 · ムビドラTV · 影视
+#EXTINF:-1 tvg-id="rakuten.jp.138" tvg-name="ムビドラTV" tvg-chno="170" group-title="影视与综艺",ムビドラTV
 https://tv-moviedrama-tv-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-14-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=moviedramaeu&ads.rtv_content_id=14&ads.stream_type=hlslinear&channel_id=14&publishing_platform_id=16&tenant_identifier=rchannels
-#EXTINF:-1 tvg-id="rakuten.jp.130" tvg-name="CH 218 · 娱乐 TV DEEP" tvg-chno="218" group-title="影视与综艺",CH 218 · 娱乐 TV DEEP
+#EXTINF:-1 tvg-id="rakuten.jp.130" tvg-name="エンタメ～テレDEEP" tvg-chno="218" group-title="影视与综艺",エンタメ～テレDEEP
 https://deep-nagoya-tv-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-9-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=nagoyatveu&ads.rtv_content_id=9&ads.stream_type=hlslinear&channel_id=9&publishing_platform_id=16&tenant_identifier=rchannels
-#EXTINF:-1 tvg-id="rakuten.jp.131" tvg-name="CH 180 · HISTORY 历史频道" tvg-chno="180" group-title="纪录与科教",CH 180 · HISTORY 历史频道
+#EXTINF:-1 tvg-id="rakuten.jp.131" tvg-name="HISTORY" tvg-chno="180" group-title="纪录与科教",HISTORY
 https://history-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-10-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=historyeu&ads.rtv_content_id=10&ads.stream_type=hlslinear&channel_id=10&publishing_platform_id=16&tenant_identifier=rchannels
-#EXTINF:-1 tvg-id="rakuten.jp.126" tvg-name="CH 181 · 军事与科技" tvg-chno="181" group-title="纪录与科教",CH 181 · 军事与科技
+#EXTINF:-1 tvg-id="rakuten.jp.126" tvg-name="ミリタリー＆テクノロジー" tvg-chno="181" group-title="纪录与科教",ミリタリー＆テクノロジー
 https://military-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-6-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=militaryeu&ads.rtv_content_id=6&ads.stream_type=hlslinear&channel_id=6&publishing_platform_id=16&tenant_identifier=rchannels
-#EXTINF:-1 tvg-id="rakuten.jp.137" tvg-name="CH 192 · 猫狗频道" tvg-chno="192" group-title="兴趣与棋牌",CH 192 · 猫狗频道
+#EXTINF:-1 tvg-id="rakuten.jp.137" tvg-name="ワンニャンチャンネル" tvg-chno="192" group-title="兴趣与棋牌",ワンニャンチャンネル
 https://pet-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-18-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=peteu&ads.rtv_content_id=18&ads.stream_type=hlslinear&channel_id=18&publishing_platform_id=16&tenant_identifier=rchannels
-#EXTINF:-1 tvg-id="rakuten.jp.113" tvg-name="CH 196 · ぷれいば！· 游戏" tvg-chno="196" group-title="兴趣与棋牌",CH 196 · ぷれいば！· 游戏
+#EXTINF:-1 tvg-id="rakuten.jp.113" tvg-name="ぷれいば！ ～ゲーム専門チャンネル～" tvg-chno="196" group-title="兴趣与棋牌",ぷれいば！ ～ゲーム専門チャンネル～
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-game-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.136" tvg-name="CH 198 · 钓鱼" tvg-chno="198" group-title="兴趣与棋牌",CH 198 · 钓鱼
+#EXTINF:-1 tvg-id="rakuten.jp.136" tvg-name="釣り" tvg-chno="198" group-title="兴趣与棋牌",釣り
 https://fishing-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-16-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=fishingeu&ads.rtv_content_id=16&ads.stream_type=hlslinear&channel_id=16&publishing_platform_id=16&tenant_identifier=rchannels
-#EXTINF:-1 tvg-id="rakuten.jp.133" tvg-name="CH 204 · 围棋与将棋" tvg-chno="204" group-title="兴趣与棋牌",CH 204 · 围棋与将棋
+#EXTINF:-1 tvg-id="rakuten.jp.133" tvg-name="囲碁・将棋ライト" tvg-chno="204" group-title="兴趣与棋牌",囲碁・将棋ライト
 https://igo-shogi-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-12-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=igoshogieu&ads.rtv_content_id=12&ads.stream_type=hlslinear&channel_id=12&publishing_platform_id=16&tenant_identifier=rchannels
-#EXTINF:-1 tvg-id="rakuten.jp.36" tvg-name="CH 205 · 将棋" tvg-chno="205" group-title="兴趣与棋牌",CH 205 · 将棋
+#EXTINF:-1 tvg-id="rakuten.jp.36" tvg-name="将棋" tvg-chno="205" group-title="兴趣与棋牌",将棋
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-shogicmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.139" tvg-name="CH 206 · 麻将" tvg-chno="206" group-title="兴趣与棋牌",CH 206 · 麻将
+#EXTINF:-1 tvg-id="rakuten.jp.139" tvg-name="麻雀" tvg-chno="206" group-title="兴趣与棋牌",麻雀
 https://mahjong-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-17-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=mahjongeu&ads.rtv_content_id=17&ads.stream_type=hlslinear&channel_id=17&publishing_platform_id=16&tenant_identifier=rchannels
-#EXTINF:-1 tvg-id="rakuten.jp.134" tvg-name="CH 207 · 弹珠机与老虎机" tvg-chno="207" group-title="兴趣与棋牌",CH 207 · 弹珠机与老虎机
+#EXTINF:-1 tvg-id="rakuten.jp.134" tvg-name="パチンコ・パチスロ" tvg-chno="207" group-title="兴趣与棋牌",パチンコ・パチスロ
 https://pachinko-slots-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-15-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=pachisloeu&ads.rtv_content_id=15&ads.stream_type=hlslinear&channel_id=15&publishing_platform_id=16&tenant_identifier=rchannels
-#EXTINF:-1 tvg-id="rakuten.jp.104" tvg-name="CH 227 · That’s 70s" tvg-chno="227" group-title="音乐",CH 227 · That’s 70s
+#EXTINF:-1 tvg-id="rakuten.jp.104" tvg-name="that’s 70s" tvg-chno="227" group-title="音乐",that’s 70s
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow70s-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.105" tvg-name="CH 228 · That’s 80s" tvg-chno="228" group-title="音乐",CH 228 · That’s 80s
+#EXTINF:-1 tvg-id="rakuten.jp.105" tvg-name="that’s 80s" tvg-chno="228" group-title="音乐",that’s 80s
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow80s-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.106" tvg-name="CH 229 · That’s 90s / 00s" tvg-chno="229" group-title="音乐",CH 229 · That’s 90s / 00s
+#EXTINF:-1 tvg-id="rakuten.jp.106" tvg-name="that’s 90s00s" tvg-chno="229" group-title="音乐",that’s 90s00s
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightning-now90s00s-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.107" tvg-name="CH 230 · That’s Rock" tvg-chno="230" group-title="音乐",CH 230 · That’s Rock
+#EXTINF:-1 tvg-id="rakuten.jp.107" tvg-name="that’s Rock" tvg-chno="230" group-title="音乐",that’s Rock
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnowrock-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.85" tvg-name="CH 233 · 演歌与歌谣" tvg-chno="233" group-title="音乐",CH 233 · 演歌与歌谣
+#EXTINF:-1 tvg-id="rakuten.jp.85" tvg-name="演歌・歌謡" tvg-chno="233" group-title="音乐",演歌・歌謡
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-enka-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.102" tvg-name="CH 118 · QVC" tvg-chno="118" group-title="购物",CH 118 · QVC
+#EXTINF:-1 tvg-id="rakuten.jp.102" tvg-name="QVC" tvg-chno="118" group-title="购物",QVC
 https://d1flvb4iqlercm.cloudfront.net/r-channel/live.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.112" tvg-name="CH 119 · GSTV 珠宝" tvg-chno="119" group-title="购物",CH 119 · GSTV 珠宝
+#EXTINF:-1 tvg-id="rakuten.jp.112" tvg-name="GSTV（宝石専門ch）" tvg-chno="119" group-title="购物",GSTV（宝石専門ch）
 https://rch01e-alive-hls.akamaized.net/15bcd044c531aa99/out/v1/339db39dc83c421f94a8cebb777e4d02/index.m3u8
-#EXTINF:-1 tvg-id="rakuten.jp.125" tvg-name="CH 239 · セクシーエンタメ" tvg-chno="239" group-title="年龄限制",CH 239 · セクシーエンタメ
+#EXTINF:-1 tvg-id="rakuten.jp.125" tvg-name="セクシーエンタメチャンネル" tvg-chno="239" group-title="年龄限制",セクシーエンタメチャンネル
 https://sexy-entertainment-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-5-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=sexyentermeeu&ads.rtv_content_id=5&ads.stream_type=hlslinear&channel_id=5&publishing_platform_id=16&tenant_identifier=rchannels
-#EXTINF:-1 tvg-id="rakuten.jp.124" tvg-name="CH 240 · おとなの歓楽街 · MEN’S NECO" tvg-chno="240" group-title="年龄限制",CH 240 · おとなの歓楽街 · MEN’S NECO
+#EXTINF:-1 tvg-id="rakuten.jp.124" tvg-name="おとなの歓楽街 by MEN’S NECO" tvg-chno="240" group-title="年龄限制",おとなの歓楽街 by MEN’S NECO
 https://mens-neco-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-4-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=mensnecoeu&ads.rtv_content_id=4&ads.stream_type=hlslinear&channel_id=4&publishing_platform_id=16&tenant_identifier=rchannels
-#EXTINF:-1 tvg-id="rakuten.jp.121" tvg-name="CH 241 · 偶像与写真" tvg-chno="241" group-title="年龄限制",CH 241 · 偶像与写真
+#EXTINF:-1 tvg-id="rakuten.jp.121" tvg-name="アイドル・グラビア" tvg-chno="241" group-title="年龄限制",アイドル・グラビア
 https://gravure-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-2-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=idolgravureeu&ads.rtv_content_id=2&ads.stream_type=hlslinear&channel_id=2&publishing_platform_id=16&tenant_identifier=rchannels
-#EXTINF:-1 tvg-id="rakuten.jp.123" tvg-name="CH 242 · 刺激ストロング" tvg-chno="242" group-title="年龄限制",CH 242 · 刺激ストロング
+#EXTINF:-1 tvg-id="rakuten.jp.123" tvg-name="刺激ストロング" tvg-chno="242" group-title="年龄限制",刺激ストロング
 https://shigeki-strong-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-1-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=shigekistrongeu&ads.rtv_content_id=1&ads.stream_type=hlslinear&channel_id=1&publishing_platform_id=16&tenant_identifier=rchannels
-#EXTINF:-1 tvg-id="rakuten.jp.122" tvg-name="CH 243 · 电影（年龄限制）" tvg-chno="243" group-title="年龄限制",CH 243 · 电影（年龄限制）
+#EXTINF:-1 tvg-id="rakuten.jp.122" tvg-name="映画（年齢制限あり）" tvg-chno="243" group-title="年龄限制",映画（年齢制限あり）
 https://adult-movies-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-3-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=adultmovieeu&ads.rtv_content_id=3&ads.stream_type=hlslinear&channel_id=3&publishing_platform_id=16&tenant_identifier=rchannels
