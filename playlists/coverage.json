@@ -1,31 +1,15 @@
 {
-  "channels": 39,
-  "covered": 23,
-  "programmes": 4086,
+  "channels": 61,
+  "covered": 52,
+  "programmes": 9887,
   "unmatched": [
     {
       "id": "ABNChina.us@SD",
       "name": "ABN China"
     },
     {
-      "id": "AndoTV.cn@SD",
-      "name": "安多卫视"
-    },
-    {
       "id": "BaichengTV.cn@SD",
       "name": "白城电视台"
-    },
-    {
-      "id": "BreadTV.cn@SD",
-      "name": "Bread TV"
-    },
-    {
-      "id": "CCTVPlus1.cn@SD",
-      "name": "CCTV+ 1"
-    },
-    {
-      "id": "CCTVPlus2.cn@SD",
-      "name": "CCTV+ 2"
     },
     {
       "id": "ChifengComprehensiveNewsChanel.cn@SD",
@@ -38,14 +22,6 @@
     {
       "id": "GuangzhouTV.cn@SD",
       "name": "广州电视台"
-    },
-    {
-      "id": "HarbinComprehensiveNewsChannel.cn@SD",
-      "name": "哈尔滨新闻综合"
-    },
-    {
-      "id": "HarbinMovieChannel.cn@SD",
-      "name": "哈尔滨影视"
     },
     {
       "id": "JingmenComprehensiveNewsChannel.cn@SD",
@@ -62,14 +38,10 @@
     {
       "id": "TonghuaTV.cn@SD",
       "name": "通化电视台"
-    },
-    {
-      "id": "YanbianCineseComprehensiveChannel.cn@SD",
-      "name": "延边汉语综合"
     }
   ],
-  "start": "2026-12-23T00:00:00+08:00",
-  "stop": "2026-12-30T00:00:00+08:00",
+  "start": "2026-12-24T00:00:00+08:00",
+  "stop": "2026-12-31T00:00:00+08:00",
   "invalid_sources": 0,
   "source_failures": []
 }
