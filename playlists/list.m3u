@@ -32,7 +32,7 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV12.cn" group-title="央视" tvg-name="CCTV-12 社会与法",CCTV-12 社会与法
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV13.cn" group-title="央视" tvg-name="CCTV-13",CCTV-13
-http://60.13.52.236:65500/newlive/live/hls/13/live.m3u8
+http://219.147.245.238:25480/newlive/live/hls/14/live.m3u8
 #EXTINF:-1 tvg-id="CCTV14.cn" group-title="央视" tvg-name="CCTV-14",CCTV-14
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV15.cn" group-title="央视" tvg-name="CCTV-15",CCTV-15
