@@ -16,6 +16,11 @@
 
 节目规则匹配应用已取得的节目表。
 
+## 精选节目规则
+
+- [curated-programmes.json](https://raw.githubusercontent.com/nifeqc-hub/UsIPTV_Rules/main/hultv/rules/curated-programmes.json) · 280 项精选节目，按指定频道和节目标题匹配，需要支持 v2 规则包的客户端。
+- [AtomGit 国内镜像和订阅直链](https://atomgit.com/Cyberpsychosis77/hultv-rules/blob/main/SUBSCRIPTIONS.md)
+
 ## 精选节目目录
 
 [curated.json](reference/curated.json) 保留 280 项内置精选的指定频道、标题条件和介绍。此文件用于查阅，精选匹配由 HulTV 内置索引执行。
