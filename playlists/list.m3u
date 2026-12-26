@@ -7,8 +7,12 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV4.cn" group-title="央视" tvg-name="CCTV-4 中文国际",CCTV-4 中文国际
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
+#EXTINF:-1 tvg-id="CCTV4K.cn" group-title="央视" tvg-name="CCTV-4K",CCTV-4K
+http://104.152.209.49:8181/720p/cctv4k.m3u8
 #EXTINF:-1 tvg-id="CCTV5.cn" group-title="央视" tvg-name="CCTV-5 体育",CCTV-5 体育
-http://173.208.234.146/live/cctv5.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
+#EXTINF:-1 tvg-id="CCTV5.cn" group-title="央视" tvg-name="CCTV-5 体育 · 线路 2",CCTV-5 体育 · 线路 2
+http://122.136.195.178:8085/hls/5/index.m3u8
 #EXTINF:-1 tvg-id="CCTV5Plus.cn" group-title="央视" tvg-name="CCTV-5+ 体育赛事",CCTV-5+ 体育赛事
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn" group-title="央视" tvg-name="CCTV-6",CCTV-6
@@ -16,11 +20,11 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV7.cn" group-title="央视" tvg-name="CCTV-7",CCTV-7
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV8.cn" group-title="央视" tvg-name="CCTV-8",CCTV-8
-http://8.138.7.223/so/tool/live/20261201111447_00007.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV8K.cn@HD" group-title="央视" tvg-name="CCTV-8K",CCTV-8K
-http://192.151.150.154/live/cctv8k.m3u8
+http://104.152.209.49:8181/720p/cctv8k.m3u8
 #EXTINF:-1 tvg-id="CCTV9.cn" group-title="央视" tvg-name="CCTV-9 纪录",CCTV-9 纪录
-http://173.208.234.146/live/cctv9.m3u8
+http://122.136.195.178:8085/hls/9/index.m3u8
 #EXTINF:-1 tvg-id="CCTV10.cn" group-title="央视" tvg-name="CCTV-10",CCTV-10
 http://122.136.195.178:8085/hls/10/index.m3u8
 #EXTINF:-1 tvg-id="CCTV11.cn" group-title="央视" tvg-name="CCTV-11",CCTV-11
@@ -30,59 +34,83 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV13.cn" group-title="央视" tvg-name="CCTV-13",CCTV-13
 http://60.13.52.236:65500/newlive/live/hls/13/live.m3u8
 #EXTINF:-1 tvg-id="CCTV14.cn" group-title="央视" tvg-name="CCTV-14",CCTV-14
-http://104.152.209.49:8181/720p/cctv14.m3u8
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV15.cn" group-title="央视" tvg-name="CCTV-15",CCTV-15
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV16.cn" group-title="央视" tvg-name="CCTV-16 奥林匹克",CCTV-16 奥林匹克
-http://219.147.245.238:25480/newlive/live/hls/107/live.m3u8
+http://122.136.195.178:8085/hls/16/index.m3u8
 #EXTINF:-1 tvg-id="CCTV17.cn" group-title="央视" tvg-name="CCTV-17",CCTV-17
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
-#EXTINF:-1 tvg-id="CCTVWorldGeography.cn@SD" group-title="央视专题" tvg-name="世界地理",世界地理
-http://173.208.212.130:8181/720p/sjdl.m3u8
-#EXTINF:-1 tvg-id="CCTVHealth.cn@HD" group-title="央视专题" tvg-name="卫生健康",卫生健康
-http://173.208.212.130:8181/1080p/wsjk.m3u8
-#EXTINF:-1 tvg-id="CCTVBilliards.cn@HD" group-title="央视专题" tvg-name="央视台球",央视台球
-http://173.208.212.130:8181/720p/ystq.m3u8
-#EXTINF:-1 tvg-id="CCTVTheFirstTheater.cn@HD" group-title="央视专题" tvg-name="第一剧场",第一剧场
-http://173.208.212.130:8181/720p/dyjc.m3u8
-#EXTINF:-1 tvg-id="CCTVStormFootball.cn@HD" group-title="央视专题" tvg-name="风云足球",风云足球
-http://173.208.212.130:8181/720p/fyzq.m3u8
-#EXTINF:-1 tvg-id="CCTVStormMusic.cn@HD" group-title="央视专题" tvg-name="风云音乐",风云音乐
-http://173.208.212.130:8181/720p/fyyy.m3u8
+#EXTINF:-1 tvg-id="SanshaTV.cn" group-title="卫视" tvg-name="三沙卫视",三沙卫视
+http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
 #EXTINF:-1 tvg-id="DragonTV.cn" group-title="卫视" tvg-name="东方卫视",东方卫视
 https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+#EXTINF:-1 tvg-id="YunnanSatelliteTV.cn" group-title="卫视" tvg-name="云南卫视",云南卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
+#EXTINF:-1 tvg-id="InnerMongoliaTV.cn" group-title="卫视" tvg-name="内蒙古卫视",内蒙古卫视
+http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 #EXTINF:-1 tvg-id="BeijingSatelliteTV.cn" group-title="卫视" tvg-name="北京卫视",北京卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
 #EXTINF:-1 tvg-id="XiamenStarTVChina.cn@SD" group-title="卫视" tvg-name="厦门卫视",厦门卫视
 http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
-#EXTINF:-1 tvg-id="XiamenStarTVChina.cn@SD" group-title="卫视" tvg-name="厦门卫视 · 线路 2",厦门卫视 · 线路 2
-http://192.151.150.154/live/xmws.m3u8
+#EXTINF:-1 tvg-id="SichuanTV.cn" group-title="卫视" tvg-name="四川卫视",四川卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
+#EXTINF:-1 tvg-id="NingxiaSatelliteChannel.cn" group-title="卫视" tvg-name="宁夏卫视",宁夏卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8
 #EXTINF:-1 tvg-id="AnhuiTV.cn" group-title="卫视" tvg-name="安徽卫视",安徽卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8
+#EXTINF:-1 tvg-id="ShandongSatelliteTV.cn" group-title="卫视" tvg-name="山东卫视",山东卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8
+#EXTINF:-1 tvg-id="ShanxiTV.cn" group-title="卫视" tvg-name="山西卫视",山西卫视
+http://hbhyjq.ufyct.com:1088/hls/56/index.m3u8
+#EXTINF:-1 tvg-id="GuangdongSatelliteTV.cn" group-title="卫视" tvg-name="广东卫视",广东卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8
+#EXTINF:-1 tvg-id="GuangxiTV.cn" group-title="卫视" tvg-name="广西卫视",广西卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
 #EXTINF:-1 tvg-id="KangbaTV.cn@SD" group-title="卫视" tvg-name="康巴卫视",康巴卫视
 http://110.185.237.164:8888/hls/30/index.m3u8
+#EXTINF:-1 tvg-id="JiangsuSatelliteTV.cn" group-title="卫视" tvg-name="江苏卫视",江苏卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
+#EXTINF:-1 tvg-id="JiangxiTV.cn" group-title="卫视" tvg-name="江西卫视",江西卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
 #EXTINF:-1 tvg-id="HebeiTV.cn@SD" group-title="卫视" tvg-name="河北卫视",河北卫视
-https://event.pull.hebtv.com/live/live101.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
+#EXTINF:-1 tvg-id="HenanTV.cn" group-title="卫视" tvg-name="河南卫视",河南卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
 #EXTINF:-1 tvg-id="ZhejiangSatelliteTV.cn" group-title="卫视" tvg-name="浙江卫视",浙江卫视
 https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+#EXTINF:-1 tvg-id="HainanTV.cn" group-title="卫视" tvg-name="海南卫视",海南卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
 #EXTINF:-1 tvg-id="FujianStraitsTV.cn@SD" group-title="卫视" tvg-name="海峡卫视",海峡卫视
 http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
+#EXTINF:-1 tvg-id="ShenzhenSatelliteTV.cn" group-title="卫视" tvg-name="深圳卫视",深圳卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
 #EXTINF:-1 tvg-id="HunanTV.cn@SD" group-title="卫视" tvg-name="湖南卫视",湖南卫视
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-id="GansuSatelliteTV.cn" group-title="卫视" tvg-name="甘肃卫视",甘肃卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8
+#EXTINF:-1 tvg-id="XizangTVChinese.cn" group-title="卫视" tvg-name="西藏卫视",西藏卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8
 #EXTINF:-1 tvg-id="XizangTVTibetan.cn@SD" group-title="卫视" tvg-name="西藏藏语卫视",西藏藏语卫视
 https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
+#EXTINF:-1 tvg-id="GuizhouTV.cn" group-title="卫视" tvg-name="贵州卫视",贵州卫视
+https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
+#EXTINF:-1 tvg-id="LiaoningTV.cn" group-title="卫视" tvg-name="辽宁卫视",辽宁卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
+#EXTINF:-1 tvg-id="ShaanxiSatelitalTV.cn" group-title="卫视" tvg-name="陕西卫视",陕西卫视
+http://stream.snrtv.com/sxbc-star-bgsuU2.m3u8
 #EXTINF:-1 tvg-id="QinghaiTV.cn" group-title="卫视" tvg-name="青海卫视",青海卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8
 #EXTINF:-1 tvg-id="HeilongjiangTV.cn" group-title="卫视" tvg-name="黑龙江卫视",黑龙江卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
 #EXTINF:-1 tvg-id="ChongqingSatelliteTV.cn" group-title="重庆" tvg-name="重庆卫视",重庆卫视
-http://192.151.150.154/live/cqwshd.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8
 #EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn@SD" group-title="地方新闻综合" tvg-name="东莞新闻综合",东莞新闻综合
 http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
 #EXTINF:-1 tvg-id="LanzhouComprehensiveNewsChannel.cn@SD" group-title="地方新闻综合" tvg-name="兰州新闻综合",兰州新闻综合
 https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
+#EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn" group-title="地方新闻综合" tvg-name="哈尔滨新闻综合",哈尔滨新闻综合
+http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
 #EXTINF:-1 tvg-id="SipingTV.cn@SD" group-title="地方新闻综合" tvg-name="四平电视台",四平电视台
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
 #EXTINF:-1 tvg-id="YichangSanxiaGeneralChannel.cn@SD" group-title="地方新闻综合" tvg-name="宜昌三峡综合",宜昌三峡综合
@@ -109,16 +137,30 @@ https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/i
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8
 #EXTINF:-1 tvg-id="JilinCityChannel.cn@SD" group-title="地方生活与影视" tvg-name="吉林都市",吉林都市
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8
+#EXTINF:-1 tvg-id="HarbinMovieChannel.cn" group-title="地方生活与影视" tvg-name="哈尔滨影视",哈尔滨影视
+http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 #EXTINF:-1 tvg-id="YichangSanxiaTravelLifeChannel.cn@SD" group-title="地方生活与影视" tvg-name="宜昌三峡旅游生活",宜昌三峡旅游生活
 https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 #EXTINF:-1 tvg-id="HunanEntertainmentChannel.cn@SD" group-title="地方生活与影视" tvg-name="湖南娱乐",湖南娱乐
-http://192.151.150.154/live/hnyl.m3u8
-#EXTINF:-1 tvg-id="HunanEconomyChannel.cn@SD" group-title="地方生活与影视" tvg-name="湖南经视",湖南经视
-http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODA3NzYzMCZ1dWlkPTE4ZDMxYTk1NzdmMTQ5MTViODRhYzI2MDRhOTYzMDYyJnM9NWE5OWY2YTYwNmRiNTI0ZDY3YzYxYzNhNmVkM2Y2MjMmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNJSMPP360.m3u8
+http://8.138.7.223/so/tool/live/20261205082325_00022.m3u8
+#EXTINF:-1 tvg-id="CETV1.cn" group-title="教育与少儿" tvg-name="CETV-1",CETV-1
+http://139.155.176.95:1905/923287154
+#EXTINF:-1 tvg-id="CETV2.cn" group-title="教育与少儿" tvg-name="CETV-2",CETV-2
+http://139.155.176.95:1905/923287211
+#EXTINF:-1 tvg-id="CETV4.cn" group-title="教育与少儿" tvg-name="CETV-4",CETV-4
+http://139.155.176.95:1905/923287339
 #EXTINF:-1 tvg-id="FujianChildrensChannel.cn@SD" group-title="教育与少儿" tvg-name="福建少儿",福建少儿
 http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 #EXTINF:-1 tvg-id="ABNChina.us@SD" group-title="国际与其他" tvg-name="ABN China",ABN China
 https://mediaserver.abnvideos.com/streams/abnchina.m3u8
+#EXTINF:-1 tvg-id="CGTN.cn" group-title="国际与其他" tvg-name="CGTN",CGTN
+https://english-liveali.cgtn.com/hls/yypdyyctzb/yypdyyctzbcd/playlist.m3u8
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn" group-title="国际与其他" tvg-name="CGTN纪录",CGTN纪录
+https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
+#EXTINF:-1 tvg-id="CGTNSpanish.cn" group-title="国际与其他" tvg-name="CGTN西语",CGTN西语
+https://0472.org/hls/cgtnx.m3u8
+#EXTINF:-1 tvg-id="CGTNArabic.cn" group-title="国际与其他" tvg-name="CGTN阿语",CGTN阿语
+https://0472.org/hls/cgtna.m3u8
 #EXTINF:-1 tvg-id="TVBRICSChinese.cn@SD" group-title="国际与其他" tvg-name="TV BRICS 中文",TV BRICS 中文
 https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
 #EXTINF:-1 tvg-id="ZhejiangInternationalChannel.cn@SD" group-title="国际与其他" tvg-name="浙江国际",浙江国际
